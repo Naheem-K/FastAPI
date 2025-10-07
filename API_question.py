@@ -17,12 +17,12 @@ def say_hello(name:str):
 
 # ⿢ Multiplication Endpoint ("/multiply/{number}")
 
-app = FastAPI()
-@app.get("/")
+app1 = FastAPI()
+@app1.get("/")
 def read_root():
     return ("welcome to the math API")
 
-@app.get("/multiply/{number}")
+@app1.get("/multiply/{number}")
 def number(number:int):
     result = number*5
     return ("multiply",number,"result",result)
